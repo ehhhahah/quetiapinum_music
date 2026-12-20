@@ -1,0 +1,42 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# FMOD Studio local/cache folders
+# https://www.fmod.com/docs/2.04/studio/using-source-control.html
+.cache/
+.user/
+.unsaved/
+.cache/*
+.user/*
+.unsaved/*
+
+# Profiler recordings can include large WAVs and are local diagnostics
+Metadata/ProfilerSession/*
+!Metadata/ProfilerSession/.gitkeep
+
+# Built banks stay in the repo so programmers can run the game without FMOD.
+# Uncomment to ignore them (FMOD default for source control):
+# Build/
+
+# Source WAVs are converted to OGG Vorbis for git; keep masters locally
+*.wav
+*.WAV
+*.wave
+*.WAVE
+*.tmp.ogg
+
+# Logs
+*.log
+fmod.log
+fmodstudio.log

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{c3e61c81-7786-4958-ac56-eafec334fb4f}">
+		<property name="assetPath">
+			<value>Character/Footsteps/footsteps_player_carpet_03.ogg</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>0.499958</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{9b76dc02-33d2-466e-b245-b58b1d924112}</destination>
+		</relationship>
+	</object>
+</objects>

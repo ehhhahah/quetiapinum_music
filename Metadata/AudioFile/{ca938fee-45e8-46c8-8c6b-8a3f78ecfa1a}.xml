@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{ca938fee-45e8-46c8-8c6b-8a3f78ecfa1a}">
+		<property name="assetPath">
+			<value>Foley/wood-14.ogg</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.1</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.101791</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{9b76dc02-33d2-466e-b245-b58b1d924112}</destination>
+		</relationship>
+	</object>
+</objects>

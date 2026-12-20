@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{a884ad0f-d78c-431d-8a6b-b4040d100225}">
+		<property name="name">
+			<value>Loop 13</value>
+		</property>
+		<relationship name="folder">
+			<destination>{4a7cc3e1-190b-49b9-ab84-0de7d7d9f843}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{7a4292b4-7ef5-42b4-bc03-00ce40336443}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{7a4292b4-7ef5-42b4-bc03-00ce40336443}">
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{e63474e9-2fe4-4910-8864-ce30bd3f4804}">
+		<property name="assetPath">
+			<value>Foley/steps-07.ogg</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.1</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.2961</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{9b76dc02-33d2-466e-b245-b58b1d924112}</destination>
+		</relationship>
+	</object>
+</objects>

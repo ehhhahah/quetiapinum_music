@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{d8e6c812-4e81-430e-b9d7-6d097d77af9d}">
+		<property name="name">
+			<value>Organ3_State</value>
+		</property>
+		<relationship name="folder">
+			<destination>{f3e61fbc-3a96-445e-ad3c-d7fe32b22a16}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{63c03dc5-4af9-4292-9f78-e4d74cca5722}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{63c03dc5-4af9-4292-9f78-e4d74cca5722}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

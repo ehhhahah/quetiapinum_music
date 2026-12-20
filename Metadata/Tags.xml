@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MasterTagFolder" id="{30872f87-515f-45aa-a7fd-09e7816e0bbf}">
+		<property name="name">
+			<value>Master</value>
+		</property>
+		<relationship name="items">
+			<destination>{2bfd53c4-9cad-467c-8a00-8b6af8888c50}</destination>
+			<destination>{db48b7a2-3934-4674-b6e0-6dbb68188315}</destination>
+			<destination>{6a9c41f9-8716-4a56-b688-97be7e93d750}</destination>
+			<destination>{cf745475-68c0-410c-b572-81dc9a7d650b}</destination>
+			<destination>{9f8c8001-acef-4b75-bf7b-b5a1565e4bbf}</destination>
+			<destination>{d164fb74-24bd-4b32-9139-2e000439f4f3}</destination>
+			<destination>{d0ec713a-c3d1-464f-94ee-623b214777da}</destination>
+			<destination>{cfd66eb6-9b05-4536-9552-33d2d9b5ae6b}</destination>
+			<destination>{01efb5dd-0037-4f9e-b25b-f23dd21b8a23}</destination>
+		</relationship>
+	</object>
+	<object class="Tag" id="{2bfd53c4-9cad-467c-8a00-8b6af8888c50}">
+		<property name="name">
+			<value>async</value>
+		</property>
+	</object>
+	<object class="Tag" id="{db48b7a2-3934-4674-b6e0-6dbb68188315}">
+		<property name="name">
+			<value>hold-value</value>
+		</property>
+	</object>
+	<object class="Tag" id="{6a9c41f9-8716-4a56-b688-97be7e93d750}">
+		<property name="name">
+			<value>labeled-parameter</value>
+		</property>
+	</object>
+	<object class="Tag" id="{cf745475-68c0-410c-b572-81dc9a7d650b}">
+		<property name="name">
+			<value>multi-instrument</value>
+		</property>
+	</object>
+	<object class="Tag" id="{9f8c8001-acef-4b75-bf7b-b5a1565e4bbf}">
+		<property name="name">
+			<value>one-shot</value>
+		</property>
+	</object>
+	<object class="Tag" id="{d164fb74-24bd-4b32-9139-2e000439f4f3}">
+		<property name="name">
+			<value>parameter</value>
+		</property>
+	</object>
+	<object class="Tag" id="{d0ec713a-c3d1-464f-94ee-623b214777da}">
+		<property name="name">
+			<value>random-modulator</value>
+		</property>
+	</object>
+	<object class="Tag" id="{cfd66eb6-9b05-4536-9552-33d2d9b5ae6b}">
+		<property name="name">
+			<value>send</value>
+		</property>
+	</object>
+	<object class="Tag" id="{01efb5dd-0037-4f9e-b25b-f23dd21b8a23}">
+		<property name="name">
+			<value>spatializer</value>
+		</property>
+	</object>
+</objects>
